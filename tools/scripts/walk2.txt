@@ -1,0 +1,7 @@
+# two controllers, both walk
+8 8.2 A
+12 12.2 A
+14 14.2 2:A
+18 21 LS_UP
+18 21 2:LS_UP
+22 22.2 2:A

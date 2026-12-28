@@ -1,0 +1,19 @@
+# title, new game with a profile name (AAA), down to OK, on into the game
+7 7.2 START
+9 9.2 A
+10 10.2 A
+11 11.2 A
+12 12.15 DOWN
+12.6 12.75 DOWN
+13.2 13.35 DOWN
+13.8 13.95 DOWN
+14.4 14.55 DOWN
+15 15.15 DOWN
+17 17.2 A
+21 21.2 A
+25 25.2 A
+29 29.2 A
+33 33.2 A
+37 37.2 START
+41 41.2 A
+45 45.2 A

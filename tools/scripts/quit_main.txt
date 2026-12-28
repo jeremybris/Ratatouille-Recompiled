@@ -1,0 +1,13 @@
+# main menu: Quit, No, then Quit, Yes: the game closes
+11 11.2 START
+12.5 12.7 START
+14 14.2 A
+17 17.2 A
+20 20.2 A
+23 23.2 A
+27 27.25 UP
+30 30.25 A
+33 33.25 A
+39 39.25 A
+42 42.25 RIGHT
+48 48.25 A

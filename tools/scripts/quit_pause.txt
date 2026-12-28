@@ -1,0 +1,14 @@
+# pause menu: Quit to Desktop, Yes: the game closes
+11 11.2 START
+12.5 12.7 START
+14 14.2 A
+17 17.2 A
+20 20.2 A
+23 23.2 A
+26 26.2 A
+56 56.3 A
+60 60.4 START
+64 64.25 UP
+67 67.25 A
+70 70.25 RIGHT
+76 76.25 A

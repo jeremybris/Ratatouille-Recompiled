@@ -1,0 +1,8 @@
+# frame rate caps: once Remy is under control, forward with two jumps, the same at every cap (tools/speed.py beside it)
+6 6.2 START
+8 8.2 A
+27 27.2 A
+30 30.2 A
+34 37 LS_UP
+35 35.2 A
+36.2 36.4 A

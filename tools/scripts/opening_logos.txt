@@ -1,0 +1,12 @@
+# the same with skip_intro=false: a press past each of the five logos first
+4 4.2 A
+8 8.2 A
+12 12.2 A
+16 16.2 A
+20 20.2 A
+27 27.2 START
+30 30.2 A
+33 33.2 A
+36 36.2 A
+39 39.2 A
+42 42.2 A

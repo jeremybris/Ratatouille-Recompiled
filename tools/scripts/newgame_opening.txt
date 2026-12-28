@@ -1,0 +1,19 @@
+# new game with a profile name (AAA) in a slot without one, through to the first level; later presses pass its first scene
+11 11.2 START
+13 13.2 A
+14 14.2 A
+15 15.2 A
+16 16.15 DOWN
+16.6 16.75 DOWN
+17.2 17.35 DOWN
+17.8 17.95 DOWN
+18.4 18.55 DOWN
+19 19.15 DOWN
+21 21.2 A
+25 25.2 A
+33 33.2 A
+37 37.2 A
+46 46.2 A
+49 49.2 A
+52 52.2 A
+54 58 LS_UP

@@ -1,0 +1,9 @@
+# load the saved profile
+7 7.2 START
+10 10.2 A
+13 13.2 A
+16 16.2 A
+19 19.2 A
+22 22.2 A
+25 25.2 A
+28 28.2 A

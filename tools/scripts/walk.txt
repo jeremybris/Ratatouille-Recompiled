@@ -1,0 +1,7 @@
+# past any video or message, then forward with a jump and a camera turn
+6 6.2 START
+8 8.2 A
+10 13 LS_UP
+11 11.2 A
+13 14 RS_RIGHT
+14 17 LS_UP

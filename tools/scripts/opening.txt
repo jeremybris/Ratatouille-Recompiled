@@ -1,0 +1,7 @@
+# load the saved profile and leave the opening alone: no press after the game starts
+11 11.2 START
+14 14.2 A
+17 17.2 A
+20 20.2 A
+23 23.2 A
+26 26.2 A

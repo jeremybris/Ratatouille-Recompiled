@@ -145,9 +145,9 @@ uint32_t KernelThunkAddress(uint32_t ordinal) { return kKernelThunkBase + ordina
 
 }  // namespace dispatch
 
-// beside the executable, where the next build takes it from (cmake/XbeRecomp.cmake)
+// beside the executable, where the next build takes it from (cmake/XbeRecomp.cmake); under a launcher, in its data folder
 static void RecordMissed(uint32_t target) {
-    std::ofstream f(app::ExeDir() / "missed.txt", std::ios::app);
+    std::ofstream f(app::DataDir() / "missed.txt", std::ios::app);
     f << std::hex << g_entry << " " << target << "\n";
     LOGE("%08X is in missed.txt now, build again to recompile it", target);
 }

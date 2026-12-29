@@ -15,7 +15,7 @@ Checked on 27 and 28 December 2026 on one Windows 11 PC (Intel Arc B390), with s
 
 - **Works:** title screen and menus, creating, saving and loading a profile, the intro video, the start of the story levels, dream worlds, chases, slides and raft levels, Rat Race for two players through the opening seconds, sound output, 16:9 and 4:3 picture, the settings panel, Recomp Settings in the Options menu, quitting from the main and pause menus, 60 fps in a minute of the kitchen level. Game speed and movement are the same at 30, 60 and 120 fps in the first garden level (speed also uncapped, about 190 fps).
 - **Renderers:** DirectX 12 for everything above. DirectX 11 and Vulkan were compared in one level and looked the same.
-- **Not tested:** playing any level to its end, chases, slides and minigames above 60 fps, saving during the story, the cooking minigames as the story starts them, the other multi-player minigames (locked at the start), a real controller, HDR, texture replacement, MSAA and Linux. The v0.1.0 zip was extracted, set up and run into the first garden level on the same PC only.
+- **Not tested:** playing any level to its end, chases, slides and minigames above 60 fps, saving during the story, the cooking minigames as the story starts them, the other multi-player minigames (locked at the start), a real controller, HDR, texture replacement, MSAA and Linux. The v0.1.0 zip was extracted, set up and run into the first garden level on the same PC only, and the v0.1.1 zip to the title screen. RecompLauncher itself was not tried: a script made the same calls it makes.
 
 ## Installation
 
@@ -32,7 +32,7 @@ You need Windows 10 or 11 (64-bit) and your own copy of the USA release for the 
 
 ### With RecompLauncher
 
-Releases after v0.1.0 carry a `recomplauncher.json`, so [RecompLauncher](https://recomplauncher.com) can ask for your copy of the game, translate its code and show the settings. Under the launcher everything the port writes (saves, settings, logs, caches, texture packs) is in the `recompdata` folder inside the game's folder.
+Releases from v0.1.1 on carry a `recomplauncher.json`, so [RecompLauncher](https://recomplauncher.com) can ask for your copy of the game, translate its code and show the settings. Under the launcher everything the port writes (saves, settings, logs, caches, texture packs) is in the `recompdata` folder inside the game's folder.
 
 - The launcher marks [Redump's full dump of the USA disc](http://redump.org/disc/49747/) (TQ-265, 7,825,162,240 bytes, CRC32 `7dc8f077`) as verified. A trimmed image (XISO) works too, without the mark.
 - If you played a zip release before and add that folder to the launcher, your saves are not moved: copy `hdd` and `settings.toml` into `recompdata`.

@@ -1,5 +1,7 @@
 # Ratatouille - XBE Recomp
 
+<a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a>
+
 An unofficial native PC port of the original Xbox version of Ratatouille (USA, 2007), with extended graphics options and other enhancements.
 
 This port was created using the [Xbox XBE Recomp](https://github.com/TGP482/XboxXBE-Recomp) tool.
@@ -27,6 +29,13 @@ You need Windows 10 or 11 (64-bit) and your own copy of the USA release for the 
 - The same settings are in the game itself: **Options > Recomp Settings**, from the main menu and from the pause menu. Up and Down pick a line, Left and Right (or A) change it, and the first line, `Page`, goes through Display, Graphics, General, Input Devices and Textures. Changes take effect and are saved at once.
 - To close the game, choose **Quit** on the main menu or **Quit to Desktop** on the pause menu. Both ask first. **Quit Game** on the pause menu is the game's own line and goes back to the main menu.
 - `SKIP INTRO VIDEOS` in the overlay (`skip_intro` in `settings.toml`) is on by default. It leaves out the five company logos at the start and the story's opening movie before the first level. Turn it off to see them; the logos come back at the next start.
+
+### With RecompLauncher
+
+Releases after v0.1.0 carry a `recomplauncher.json`, so [RecompLauncher](https://recomplauncher.com) can ask for your copy of the game, translate its code and show the settings. Under the launcher everything the port writes (saves, settings, logs, caches, texture packs) is in the `recompdata` folder inside the game's folder.
+
+- The launcher marks [Redump's full dump of the USA disc](http://redump.org/disc/49747/) (TQ-265, 7,825,162,240 bytes, CRC32 `7dc8f077`) as verified. A trimmed image (XISO) works too, without the mark.
+- If you played a zip release before and add that folder to the launcher, your saves are not moved: copy `hdd` and `settings.toml` into `recompdata`.
 
 ## Features
 

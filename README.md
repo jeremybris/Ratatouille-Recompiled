@@ -11,11 +11,11 @@ This port was created using the [Xbox XBE Recomp](https://github.com/TGP482/Xbox
 
 ## Status
 
-Checked on 27 and 28 December 2026 on one Windows 11 PC (Intel Arc B390), with scripted input:
+Checked from 27 December 2026 to 1 January 2027 on one Windows 11 PC (Intel Arc B390), with scripted input:
 
 - **Works:** title screen and menus, creating, saving and loading a profile, the intro video, the start of the story levels, dream worlds, chases, slides and raft levels, Rat Race for two players through the opening seconds, sound output, 16:9 and 4:3 picture, the settings panel, Recomp Settings in the Options menu, quitting from the main and pause menus, 60 fps in a minute of the kitchen level. Game speed and movement are the same at 30, 60 and 120 fps in the first garden level (speed also uncapped, about 190 fps).
-- **Renderers:** DirectX 12 for everything above. DirectX 11 and Vulkan were compared in one level and looked the same.
-- **Not tested:** playing any level to its end, chases, slides and minigames above 60 fps, saving during the story, the cooking minigames as the story starts them, the other multi-player minigames (locked at the start), a real controller, HDR, texture replacement, MSAA and Linux. The v0.1.0 zip was extracted, set up and run into the first garden level on the same PC only, and the v0.1.1 zip to the title screen. RecompLauncher itself was not tried: a script made the same calls it makes.
+- **Renderers:** DirectX 12 for everything above. DirectX 11 and Vulkan were compared in one level and in the opening scene, and looked the same.
+- **Not tested:** playing any level to its end, chases, slides and minigames above 60 fps, saving during the story, the cooking minigames as the story starts them, the other multi-player minigames (locked at the start), a real controller, HDR, texture replacement, MSAA and Linux. The v0.1.0 zip was extracted, set up and run into the first garden level on the same PC only, the v0.1.1 zip to the title screen, and the v0.1.2 zip through the opening scene of a new game. RecompLauncher itself was not tried: a script made the same calls it makes.
 
 ## Installation
 
